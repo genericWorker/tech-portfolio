@@ -1,0 +1,11 @@
+rank,name,ticker,founded,market_cap_trillions,employees,products,country,country_code
+1,NVIDIA,NVDA,1993,5.00,29600,CUDA|GeForce|DGX,United States,US
+2,Apple,AAPL,1976,3.50,161000,iPhone|Mac|iOS|iCloud,United States,US
+3,Microsoft,MSFT,1975,3.20,228000,Windows|Azure|Office|GitHub,United States,US
+4,Alphabet,GOOGL,1998,2.35,182000,Search|YouTube|Android|Cloud,United States,US
+5,Amazon,AMZN,1994,2.25,1540000,AWS|Prime|Kindle,United States,US
+6,Meta Platforms,META,2004,1.55,72000,Facebook|Instagram|WhatsApp,United States,US
+7,TSMC,TSM,1987,1.05,77000,N3|N2|CoWoS,Taiwan,TW
+8,Broadcom,AVGO,1961,0.95,20000,VMware|Networking|Custom AI,United States,US
+9,ASML,ASML,1984,0.34,42000,EUV|High-NA EUV,Netherlands,NL
+10,SAP,SAP,1972,0.31,105000,S/4HANA|Business AI,Germany,DE
