@@ -1,5 +1,7 @@
-package edu.dccc.portfolio;
+package edu.portfolio.dccc;
 
+import edu.dccc.portfolio.Company;
+import edu.dccc.portfolio.CompanyLoader;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 

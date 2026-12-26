@@ -1,5 +1,7 @@
-package edu.dccc.portfolio;
+package edu.portfolio.dccc;
 
+import edu.dccc.portfolio.Company;
+import edu.dccc.portfolio.PortfolioAnalyzer;
 import org.junit.jupiter.api.Test;
 
 import java.util.ArrayList;
