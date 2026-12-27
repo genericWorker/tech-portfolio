@@ -13,6 +13,10 @@ public class CompanyLoader {
         List<Company> companies = new ArrayList<>();
         List<String> lines = Files.readAllLines(csvPath, StandardCharsets.UTF_8);
 
+        if (lines.isEmpty()) {
+            return companies;
+        }
+
         for (int i = 1; i < lines.size(); i++) {
             String line = lines.get(i).trim();
             if (!line.isEmpty()) {
@@ -30,22 +34,22 @@ public class CompanyLoader {
             );
         }
 
-        int rank = Integer.parseInt(parts[0].trim());
-        String companyName = parts[1].trim();
-        String stockSymbol = parts[2].trim();
-        int yearFounded = Integer.parseInt(parts[3].trim());
-        double marketValue = Double.parseDouble(parts[4].trim());
-        long numberEmployees = Long.parseLong(parts[5].trim()); // adjust Company ctor if int
-        // parts[6] is intentionally skipped if your schema has an unused/extra field; confirm column order
+        String companyName = parts[0].trim();
+        String stockSymbol = parts[1].trim();
+        int yearFounded = Integer.parseInt(parts[2].trim());
+        double marketValue = Double.parseDouble(parts[3].trim());
+        int numberEmployees = Math.toIntExact(Long.parseLong(parts[4].trim()));
+        int rank = Integer.parseInt(parts[5].trim());
+        String popularProducts = parts[6].replace("|", ", ").trim();
         String country = parts[7].trim();
-        String popularProducts = parts[8].replace("|", ", ").trim();
+        // parts[8] is sector; keep or pass if you add a 9-arg Company constructor.
 
         return new Company(
                 companyName,
                 stockSymbol,
                 yearFounded,
                 marketValue,
-                (int) numberEmployees, // or update Company to accept long
+                numberEmployees,
                 rank,
                 popularProducts,
                 country

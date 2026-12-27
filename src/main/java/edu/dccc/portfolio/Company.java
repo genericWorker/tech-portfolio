@@ -49,4 +49,50 @@ public class Company {
         }
         return result;
     }
+
+    public String getCompanyName() {
+        return companyName;
+    }
+
+    public String getStockSymbol() {
+        return stockSymbol;
+    }
+
+    public int getYearFounded() {
+        return yearFounded;
+    }
+
+    public double getMarketValue() {
+        return marketValue;
+    }
+
+    public int getNumberEmployees() {
+        return numberEmployees;
+    }
+
+    public int getRank() {
+        return rank;
+    }
+
+    public String getPopularProducts() {
+        return popularProducts;
+    }
+
+    public String getCountry() {
+        return country;
+    }
+
+    @Override
+    public String toString() {
+        return "Company{" +
+                "companyName='" + companyName + '\'' +
+                ", stockSymbol='" + stockSymbol + '\'' +
+                ", yearFounded=" + yearFounded +
+                ", marketValue=" + marketValue +
+                ", numberEmployees=" + numberEmployees +
+                ", rank=" + rank +
+                ", popularProducts='" + popularProducts + '\'' +
+                ", country='" + country + '\'' +
+                '}';
+    }
 }

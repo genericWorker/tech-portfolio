@@ -1,4 +1,4 @@
-package edu.portfolio.dccc;
+package edu.dccc.portfolio;
 
 import edu.dccc.portfolio.Company;
 import edu.dccc.portfolio.CompanyLoader;

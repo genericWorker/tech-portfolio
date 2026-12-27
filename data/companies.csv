@@ -1,11 +1,26 @@
-rank,name,ticker,founded,market_cap_trillions,employees,products,country,country_code
-1,NVIDIA,NVDA,1993,5.00,29600,CUDA|GeForce|DGX,United States,US
-2,Apple,AAPL,1976,3.50,161000,iPhone|Mac|iOS|iCloud,United States,US
-3,Microsoft,MSFT,1975,3.20,228000,Windows|Azure|Office|GitHub,United States,US
-4,Alphabet,GOOGL,1998,2.35,182000,Search|YouTube|Android|Cloud,United States,US
-5,Amazon,AMZN,1994,2.25,1540000,AWS|Prime|Kindle,United States,US
-6,Meta Platforms,META,2004,1.55,72000,Facebook|Instagram|WhatsApp,United States,US
-7,TSMC,TSM,1987,1.05,77000,N3|N2|CoWoS,Taiwan,TW
-8,Broadcom,AVGO,1961,0.95,20000,VMware|Networking|Custom AI,United States,US
-9,ASML,ASML,1984,0.34,42000,EUV|High-NA EUV,Netherlands,NL
-10,SAP,SAP,1972,0.31,105000,S/4HANA|Business AI,Germany,DE
+companyName,stockSymbol,yearFounded,marketValue,numberEmployees,rank,popularProducts,country,sector
+Apple,AAPL,1976,5.023,164000,1,iPhone|Mac|iPad|Watch,United States,Consumer Tech
+Alphabet,GOOGL,1998,3.555,183000,2,Search|YouTube|Android|Cloud,United States,Internet & AI
+Microsoft,MSFT,1975,3.465,228000,3,Windows|Azure|Office|Copilot,United States,Cloud & Enterprise
+NVIDIA,NVDA,1993,3.403,36000,4,CUDA|GeForce|Data Center GPUs,United States,Semiconductors
+Amazon,AMZN,1994,2.965,1550000,5,AWS|Prime|Marketplace|Alexa,United States,Cloud & Commerce
+Broadcom,AVGO,1961,1.905,37000,6,Networking Chips|VMware|AI ASICs,United States,Semiconductors
+Meta Platforms,META,2004,1.883,74000,7,Facebook|Instagram|WhatsApp|Quest,United States,Social & AI
+TSMC,TSM,1987,1.805,77000,8,Foundry Nodes|CoWoS|N3|N2,Taiwan,Semiconductors
+Tesla,TSLA,2003,1.555,125000,9,Model 3|Model Y|FSD|Megapack,United States,EV & Autonomy
+Samsung Electronics,005930.KS,1969,0.893,267000,10,Galaxy|DRAM|NAND|Displays,South Korea,Semiconductors & Devices
+Micron Technology,MU,1978,0.860,48000,11,HBM|DRAM|SSD|NAND,United States,Memory
+AMD,AMD,1969,0.796,28000,12,Ryzen|EPYC|Radeon|Instinct,United States,Semiconductors
+SK Hynix,000660.KS,1983,0.620,50000,13,HBM|DRAM|Enterprise SSD,South Korea,Memory
+Cisco,CSCO,1984,0.525,90000,14,Catalyst|Meraki|Webex|Splunk,United States,Networking
+ASML,ASML,1984,0.518,44000,15,EUV Lithography|High-NA EUV,Netherlands,Semiconductor Equipment
+Palantir,PLTR,2003,0.502,4000,16,Foundry|Gotham|AIP|Apollo,United States,Data & AI Software
+Tencent,TCEHY,1998,0.414,105000,17,WeChat|QQ|Cloud|Gaming,China,Internet & Gaming
+Palo Alto Networks,PANW,2005,0.411,15000,18,Prisma|Cortex|Next-Gen Firewalls,United States,Cybersecurity
+Oracle,ORCL,1977,0.377,160000,19,Database|OCI|NetSuite|Cerner,United States,Enterprise Software
+Intel,INTC,1968,0.303,108000,20,Core|Xeon|Intel Foundry,United States,Semiconductors
+Arista Networks,ANET,2004,0.296,4500,21,EOS|Cloud Networking|AI Fabric,United States,Networking
+Netflix,NFLX,1997,0.269,14000,22,Streaming|Original Series|Games,United States,Streaming Media
+IBM,IBM,1911,0.269,270000,23,Mainframes|Red Hat|watsonx|Cloud,United States,Enterprise IT
+Texas Instruments,TXN,1930,0.268,34000,24,Analog Chips|Embedded Processors,United States,Analog Chips
+CrowdStrike,CRWD,2011,0.268,9500,25,Falcon|Endpoint Security|Cloud,United States,Cybersecurity
